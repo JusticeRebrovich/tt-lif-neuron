@@ -9,6 +9,9 @@ at speed and reports pass or fail on one pin.
 It started as a single neuron that used 8% of its tile. This README tells how it grew to 61%, what broke on
 the way, and how each step was verified.
 
+> **Status:** submitted to the Tiny Tapeout SKY 26D shuttle. Next step: test the fabricated chip when it
+> arrives ([bring-up plan](docs/devlog/2026-12-05-submitted.md)).
+
 - **Top module:** `tt_um_justice_lif` (1x1 tile, 10 MHz target clock)
 - **Source:** [`src/tt_um_justice_lif.v`](src/tt_um_justice_lif.v)
 - **Datasheet and pin list:** [`docs/info.md`](docs/info.md)
@@ -202,7 +205,8 @@ There are no setup or hold violations in any corner. There is one open warning: 
 (slow transistors, 100 °C, 1.60 V) 194 pins on high-fanout self-test nets have slower edges than the library
 limit. Details are in [`docs/devlog/2026-11-16-timing-and-slew.md`](docs/devlog/2026-11-16-timing-and-slew.md).
 
-Not yet done: the fabricated chip has not been tested, because it has not been manufactured.
+The design is submitted to SKY 26D. Not yet done: testing the fabricated chip, which happens after it comes
+back from manufacturing.
 
 ## The design in the tools
 
